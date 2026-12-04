@@ -166,6 +166,23 @@ Wir haben sehr produktiv gearbeitet und konnten gut weiterkommen. Tadeas hat das
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
+### Planung 04.12.2026
+
+Tadeas mit Spiel helfen, Fehler finden und Ideen dazu geben. 
+
+- [] Das Spiel testen und Tadeas einen kompletten Bericht abgeben. 
+
+#### Tagesreflexion
+<!--
+Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
+und wieso? Was konnten Sie daraus für Ihr Vorgehen lernen?
+Nicht wiederholen, was die Checkboxen schon aussagen.
+Umfang: 50 - 100 Wörter (ungefähr 3 - 6 Sätze)
+-->
+Wir haben sehr produktiv gearbeitet und konnten gut weiterkommen. Tadeas hat das nächste Level gemacht und ich konnte die AI für die Gegner erfolgreich einfügen. Ich hatte sehr lange mit der Boss Animation und Tadeas konnte während
+<!--
+Fügen Sie hier die weiteren Tage der Lernperiode ein.
+-->
 ## Lernperiode Reflexion
 <!--
 Am Ende der Lernperiode schreiben Sie eine Reflexion über die gesamte Lernperiode.
