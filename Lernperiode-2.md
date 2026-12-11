@@ -166,12 +166,15 @@ Wir haben sehr produktiv gearbeitet und konnten gut weiterkommen. Tadeas hat das
 <!--
 Fügen Sie hier die weiteren Tage der Lernperiode ein.
 -->
-### Planung 04.12.2026
+### Planung 11.12.2026
 
 Tadeas mit Spiel helfen, Fehler finden und Ideen dazu geben. 
 
-- [] Das Spiel testen und Tadeas einen kompletten Bericht abgeben. 
+- [] Ich möchte einen planer erstellen mit Hilfe von Claude AI, mit dem ich verschiedene Blocke verbinden kann um ein Objekt (Flugzeug/Rakete) zu steuern. Damit kann ich lernen wie ich für ein Spiel, dass ich aktuell spiele, bei dem man genau diese Dinge macht, wie ich es besser machen kann.
 
+- [X] Ein grosses Word-Dokument erstellen mit allen Komponenten und ihrer Funktion
+- [X] Mit Claude ein Programm erstellen, das ich im Web nutzen kann um diese Blöcke zusammen zu fügen. Die Blöcke sollten auch miteinander funktionieren können. (Bsp. Additionsblock: A = 1 B = 2 Output = 3
+- [X] Ein Simulator erstellen, der in 3D die Planung testet. 
 #### Tagesreflexion
 <!--
 Mögliche Themen: Was lief erstaunlich gut/schlecht? Wo ging der Plan nicht auf
